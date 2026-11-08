@@ -1,0 +1,5 @@
+(version 1)
+# Mini-HDMI J2 shell tabs sit at the fixed board edge (RP2350-PiZero mechanics); JLC routed-edge minimum is 0.3 mm.
+(rule "J2 shell at board edge"
+	(constraint edge_clearance (min 0.3mm))
+	(condition "A.memberOfFootprint('J2') && A.Pad_Number == 'SH'"))
