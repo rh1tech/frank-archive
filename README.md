@@ -1,6 +1,8 @@
-# FRANK Archive
+<a href="https://frank2350.com/"><img src="https://raw.githubusercontent.com/rh1tech/frank/master/.github/frank-banner.svg" alt="FRANK: small boards that run old computers and consoles. frank2350.com, rh1.tech, by Mikhail Matveev" width="100%"></a>
 
-Official page: **[frank.rh1.tech](https://frank.rh1.tech/)** — hub for all FRANK boards and firmware.
+<p align="center"><a href="https://frank2350.com/"><b>frank2350.com</b></a> · <a href="https://frank2350.com/firmware">All firmware</a> · <a href="https://rh1.tech/">rh1.tech</a></p>
+
+# FRANK Archive
 
 Archive of FRANK board revisions — schematics, layouts, and reference assets for each released and prototyped variant of the FRANK family. The current boards (FRANK Next rev B, FRANK PGA, FRANK PGA2, FRANK Mini, FRANK Nano) are in [rh1tech/frank](https://github.com/rh1tech/frank).
 
